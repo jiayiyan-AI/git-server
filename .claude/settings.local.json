@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(curl:*)",
-      "Bash(/Users/yanjiayi/Library/Python/3.9/bin/uvicorn:*)"
+      "Bash(/Users/yanjiayi/Library/Python/3.9/bin/uvicorn:*)",
+      "Bash(python3:*)"
     ],
     "deny": [],
     "ask": []

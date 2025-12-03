@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 
 from config import settings
-from routers import git
+from routers import git, files
 from middleware.auth import AuthMiddleware
 
 
@@ -17,6 +17,7 @@ if settings.AUTH_ENABLED:
 
 # 注册路由
 app.include_router(git.router)
+app.include_router(files.router)
 
 
 @app.get("/health")
