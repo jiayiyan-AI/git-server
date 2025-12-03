@@ -1,0 +1,16 @@
+[project]
+name = "git-server"
+version = "0.1.0"
+description = "Git HTTP Server based on Dulwich"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "dulwich>=0.24.10",
+    "fastapi>=0.123.5",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.11.0",
+    "uvicorn>=0.38.0",
+]
+
+[project.scripts]
+git-server = "main:run"
